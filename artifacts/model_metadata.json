@@ -1,0 +1,12 @@
+{
+  "run_id": "ffa3dc56f20a4cf2af17d976a5c78604",
+  "optimal_threshold": 0.3408759680362952,
+  "metrics": {
+    "xgb_cv_pr_auc": 0.6709154382554435,
+    "ensemble_cv_pr_auc": 0.6684175580237264,
+    "test_roc_auc": 0.849097109199411,
+    "test_pr_auc": 0.667954704833825,
+    "test_f1_score": 0.6345933562428407,
+    "optimal_threshold": 0.3408759680362952
+  }
+}
