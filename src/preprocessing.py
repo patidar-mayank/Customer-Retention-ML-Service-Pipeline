@@ -10,7 +10,7 @@ from src.config import CATEGORICAL_FEATURES, NUMERIC_FEATURES, SERVICE_COLS
 
 
 class TelcoFeatureEngineer(BaseEstimator, TransformerMixin):
-    """Cleans raw types and creates domain-specific churn features."""
+    """Cleans raw types and creates domain-specific churn features. """
 
     def fit(self, X: pd.DataFrame, y=None):
         return self
@@ -82,3 +82,4 @@ def build_preprocessor() -> Pipeline:
             ("column_transform", column_transformer),
         ]
     )
+    
